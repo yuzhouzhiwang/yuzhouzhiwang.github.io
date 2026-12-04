@@ -6,8 +6,8 @@
  * 结构：CLOUD_DATA = { version, lastUpdated, phase, PLAN, FESTIVALS, WORKDAYS }
  * ============================================================ */
 var CLOUD_DATA = {
-  version: 80,
-  lastUpdated: '2026-12-04 06:10:35',
+  version: 81,
+  lastUpdated: '2026-12-04 19:35:05',
   generatedBy: 'github-actions',
   phase: 'jinjiu',
   PLAN: {
